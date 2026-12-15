@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kronometer package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kronometer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-07-11 00:47+0000\n"
-"PO-Revision-Date: 2025-03-18 18:19+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -50,7 +51,7 @@ msgstr "Cipari:"
 #: src/gui/colorsettings.ui:41
 #, kde-format
 msgid "Color of the stopwatch display digits"
-msgstr "Hronometra ciparu krāsa:"
+msgstr "Hronometra ciparu krāsa"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/gui/fontsettings.ui:23
@@ -307,7 +308,7 @@ msgstr "Eksportēt apļus"
 #, kde-format
 msgctxt "@action"
 msgid "&Pause"
-msgstr "&Pauze"
+msgstr "&Pauzēt"
 
 #: src/gui/mainwindow.cpp:454
 #, kde-format
@@ -429,7 +430,7 @@ msgstr "„Kronometer“ ir vienkārša hronometra programma"
 #: src/main.cpp:33
 #, kde-format
 msgid "Copyright (C) 2014-2016 Elvis Angelaccio"
-msgstr "Autortiesības (C) 2014—2016 Elvis Angelaccio"
+msgstr "Autortiesības (C) 2014–2016 Elvis Angelaccio"
 
 #: src/main.cpp:39
 #, kde-format
