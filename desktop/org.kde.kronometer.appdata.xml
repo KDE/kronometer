@@ -199,7 +199,7 @@
       <li xml:lang="ka">ტაიმერის ვიჯეტის გაშვება/შეჩერება/გაგრძელება</li>
       <li xml:lang="ko">초시계 위쳇 시작/일시 정지/다시 시작</li>
       <li xml:lang="lt">Paleisti/pristabdyti/pratęsti chronometro valdiklį</li>
-      <li xml:lang="lv">Logdaļa hronometra sākšanai/pauzēšanai/atsākšanai</li>
+      <li xml:lang="lv">Logrīks hronometra sākšanai/pauzēšanai/atsākšanai</li>
       <li xml:lang="nds">Anfangen, anhollen un wiedermaken över dat Stoppklock-Lüttprogramm</li>
       <li xml:lang="nl">Start/pauzeer/hervat het stopwatch-widget</li>
       <li xml:lang="nn">Start / pause / hald fram stoppeklokka</li>
@@ -319,7 +319,7 @@
       <li xml:lang="ka">წამზომის ვიჯეტის და დოღის დროის საწყის მნიშვნელობებზე დაბრუნება</li>
       <li xml:lang="ko">초시계 위젯과 랩 시간 초기화</li>
       <li xml:lang="lt">Atstatyti chronometro valdiklį ir rato laikus</li>
-      <li xml:lang="lv">Hronometra logdaļas un apļu laiku atiestatīšana</li>
+      <li xml:lang="lv">Hronometra logrīka un apļu laiku atiestatīšana</li>
       <li xml:lang="nds">Dat Stoppklock-Lüttprogramm un de Runnentieden torüchsetten</li>
       <li xml:lang="nl">Reset het stopwatch-widget en de rondetijden</li>
       <li xml:lang="nn">Nullstilling av stoppeklokka og rundetider</li>
@@ -437,7 +437,7 @@
       <li xml:lang="ka">ფონტის მორგება: შეგიძლიათ ფონტი წამზომის ყველა ციფრისთვის ცალ-ცალკე აირჩიოთ</li>
       <li xml:lang="ko">글꼴 사용자 정의: 개별 초시계 숫자 글꼴을 별경할 수 있습니다</li>
       <li xml:lang="lt">Šriftų tinkinimas: galite pasirinkti visų chronometro skaitmenų šriftą</li>
-      <li xml:lang="lv">Fonta pielāgošana: varat izvēlēties fontus katrai hronometra logdaļai.</li>
+      <li xml:lang="lv">Fontu pielāgošana: varat izvēlēties fontus katram hronometra ciparam</li>
       <li xml:lang="nds">Schrift topassen: Du kannst de Schrift för elkeen Tall op de Stoppklock utsöken</li>
       <li xml:lang="nl">Aanpassen van het lettertype: u kunt het lettertype van elk van de cijfers van de stopwatch kiezen</li>
       <li xml:lang="nn">Tilpassa skrift: Du kan velja eigne skrifter for kvart tidselement (minutt, sekund, …) i stoppeklokka</li>
@@ -516,7 +516,7 @@
       <li xml:lang="ka">დოღის დროის გატანა: შეგიძლიათ დოღის დრო JSON ან CSV ფორმატში გაიტანოთ</li>
       <li xml:lang="ko">랩 시간 내보내기: JSON이나 CSV 형식으로 랩 시간을 내보낼 수 있습니다</li>
       <li xml:lang="lt">Rato laikų eksportavimas: galite eksportuoti rato laikus į JSON ar CSV formato failą</li>
-      <li xml:lang="lv">Apļu laiku eksports: varat eksportēt apļu laikus datnē JSON vai CVS formātā</li>
+      <li xml:lang="lv">Apļu laiku eksports: varat eksportēt apļu laikus datnē JSON vai CSV formātā</li>
       <li xml:lang="nl">Exporteren van rondetijden: u kunt de rondetijden exporteren naar een bestand met het JSON- of CSV-formaat</li>
       <li xml:lang="nn">Eksportering av rundetider. Du kan eksportera rundetidene til JSON- og CSV-format</li>
       <li xml:lang="pl">Eksportowanie czasów okrążeń: można eksportować czasy okrążeń do pliku przy użyciu formatu JSON lub CSV</li>
